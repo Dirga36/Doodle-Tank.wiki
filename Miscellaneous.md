@@ -1,7 +1,7 @@
-## Health Parameter
+## 1. Health Parameter
 Health parameter shows remaining health of the tank. Health parameter is placed at the top of the tank, and dynaimcly changing states based on the tank's health ammount.
 
-## Visual states (deliverables)
+### Visual states (deliverables)
 
 The health parameter has four canonical visual states represented by discrete color / fill levels. Each state maps to a health-percentage range.
 
