@@ -1,5 +1,5 @@
 ## Health Parameter
-Health Parameter shows remaining health of the tank.
+Health parameter shows remaining health of the tank. Health parameter is placed at the top of the tank, and dynaimcly changing states based on the tank's health ammount.
 
 ## Visual states (deliverables)
 
