@@ -28,12 +28,22 @@
 
 ### Behavior
 
-**Nearest Attackable Target (Priority 2):**
+**Nearest Attackable Target:**
 
 * Must see the target to attack (`must_see: true`)
 * Targets **monsters** (entities with the “monster” family tag)
 * Maximum detection distance: 100 blocks
 * Moves at **2.5× normal walk speed** when approaching the target
+
+```
+        "minecraft:behavior.ranged_attack": {
+          "priority": 3,
+          "ranged_fov": 90.0,
+          "attack_interval_max": 4.0,
+          "attack_interval_min": 0.8,
+          "attack_radius": 100
+        },
+```
 
 ---
 
@@ -65,11 +75,21 @@
 
 ### Behavior
 
-**Nearest Attackable Target (Priority 2):**
+**Nearest Attackable Target:**
 
 * Must see the target to attack (`must_see: true`)
 * Targets **monsters** (entities with the “monster” family tag)
 * Maximum detection distance: 75 blocks
 * Moves at **1.8× normal walk speed** when approaching the target
+
+```
+        "minecraft:behavior.ranged_attack": {
+          "priority": 3,
+          "ranged_fov": 90.0,
+          "attack_interval_max": 4.3,
+          "attack_interval_min": 1.3,
+          "attack_radius": 75
+        },
+```
 
 ---
