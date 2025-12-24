@@ -11,21 +11,6 @@
 
 ---
 
-### Physical Attributes
-
-* **Collision box:**
-
-  * Width: 5 blocks
-  * Height: 4 blocks
-
-* **Hitbox:**
-
-  * Width: 3.5 blocks
-  * Height: 2 blocks
-  * Pivot point: (0, 1.5, 0)
-
----
-
 ### Behavior
 
 **Nearest Attackable Target:**
@@ -58,21 +43,6 @@
 
 ---
 
-### Physical Attributes
-
-* **Collision box:**
-
-  * Width: 1 block
-  * Height: 4 blocks
-
-* **Hitbox:**
-
-  * Width: 4 blocks
-  * Height: 1 block
-  * Pivot point: (0, 2, 0)
-
----
-
 ### Behavior
 
 **Nearest Attackable Target:**
@@ -102,21 +72,6 @@
 * **Health:** 300 / 300 HP
 * **Movement speed:** 0.3
 * **Follow range:** 100 blocks
-
----
-
-### Physical Attributes
-
-* **Collision box:**
-
-  * Width: 4 blocks
-  * Height: 1.5 blocks
-
-* **Hitbox:**
-
-  * Width: 4 blocks
-  * Height: 1.5 blocks
-  * Pivot point: (0, 0.5, 0)
 
 ---
 
