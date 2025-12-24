@@ -94,7 +94,7 @@
 
 ---
 
-## 3. STRV 103
+## 3. Strv 103
 
 ### General Info
 
