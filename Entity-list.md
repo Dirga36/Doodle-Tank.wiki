@@ -38,7 +38,7 @@
 
 * **Experience dropped on death:** 100 XP
 * **Health:** 400 / 400 HP
-* **Movement speed:** 0.3
+* **Movement speed:** 0.25
 * **Follow range:** 75 blocks
 
 ---
@@ -70,7 +70,7 @@
 
 * **Experience dropped on death:** 150 XP
 * **Health:** 300 / 300 HP
-* **Movement speed:** 0.3
+* **Movement speed:** 0.22
 * **Follow range:** 100 blocks
 
 ---
