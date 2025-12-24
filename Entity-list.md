@@ -93,3 +93,47 @@
 ```
 
 ---
+
+## 3. STRV 103
+
+### General Info
+
+* **Experience dropped on death:** 150 XP
+* **Health:** 300 / 300 HP
+* **Movement speed:** 0.3
+* **Follow range:** 100 blocks
+
+---
+
+### Physical Attributes
+
+* **Collision box:**
+
+  * Width: 4 blocks
+  * Height: 1.5 blocks
+
+* **Hitbox:**
+
+  * Width: 4 blocks
+  * Height: 1.5 blocks
+  * Pivot point: (0, 0.5, 0)
+
+---
+
+### Behavior
+
+**Nearest Attackable Target:**
+
+* Must see the target to attack (`must_see: true`)
+* Targets **monsters** (entities with the “monster” family tag)
+* Maximum detection distance: 100 blocks
+
+```
+        "minecraft:behavior.ranged_attack": {
+          "priority": 3,
+          "ranged_fov": 90.0,
+          "attack_interval_max": 4.0,
+          "attack_interval_min": 0.8,
+          "attack_radius": 100
+        },
+```
