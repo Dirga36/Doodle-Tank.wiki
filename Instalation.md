@@ -1,9 +1,12 @@
 ## For uploading to Minecraft
-1. Clone this repository
-2. Compress doodle tank Behavior and doodle tank Resources folder into .zip
-3. Rename the compressed file's extension into ".mcaddon"
-4. Open the .mcaddon file with Minecraft (variety by device)
+1. Download the ```.mcaddon``` file from the [latest](https://github.com/Dirga36/Doodle-Tank/releases/latest) release of this repository
+2. Open the ```.mcaddon``` file with Minecraft (variety by device)
 
 ## For Development
 1. Clone this repository
-2. Start the development
+3. Navigate to the clonned repository
+3. Install dependencies
+```
+npm install
+```
+4. Start the development
