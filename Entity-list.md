@@ -1,6 +1,10 @@
 # Entity list
 
+***
+
 ## 1. Tiger 1
+
+<img width="1362" height="565" alt="tiger_1" src="https://github.com/user-attachments/assets/dff3b131-484b-4108-bf9b-333f67a08112" />
 
 ### General Info
 
@@ -33,6 +37,8 @@
 ---
 
 ## 2. Centurion Action X
+
+<img width="1362" height="565" alt="centurion_action_x" src="https://github.com/user-attachments/assets/a9c7c2aa-26ef-48ef-9451-680e4f1b14e2" />
 
 ### General Info
 
@@ -67,6 +73,8 @@
 ## 3. Strv 103
 
 ### General Info
+
+<img width="1362" height="559" alt="strv_103" src="https://github.com/user-attachments/assets/dd1ff52c-91ac-4ff2-a98c-eabf0fef5852" />
 
 * **Experience dropped on death:** 150 XP
 * **Health:** 300 / 300 HP
